@@ -1,0 +1,9 @@
+### Save client contacts
+POST http://localhost:3001/search
+content-type: application/json
+
+{
+ "title":"Software",
+ "location":"USA",
+ "number": 3
+}
